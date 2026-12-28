@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aptiv One-click DNS Debug Mode Android Root Version</string>
+    <string name="btn_start_all">Start</string>
+    <string name="btn_stop_all">Stop</string>
+    <string name="status_idle">Status: not started</string>
+    <string name="hint">ROOT required. "Start" turns on the hotspot, disables IPv6 on the hotspot interface, and starts DNS hijack (UDP 53) and the web service (80/443). DNS resolves dzsms.gwm.com.cn to the hotspot gateway IP; the web service serves the index page and the APK like the nginx project. "Stop" shuts everything down including the hotspot.</string>
+
+    <string name="eula_title">Copyright Notice</string>
+    <string name="eula_agree">Agree</string>
+    <string name="eula_reject">Decline</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">安波福一键DNS调试模式安卓root版</string>
+    <string name="btn_start_all">一键启动</string>
+    <string name="btn_stop_all">一键停止</string>
+    <string name="status_idle">状态：未启动</string>
+    <string name="hint">说明：需 ROOT。点「一键启动」将依次开启热点、关闭热点 IPv6、启动 DNS 劫持与网站（80/443）；DNS 把 dzsms.gwm.com.cn 解析到热点网关 IP，网站按 nginx 规则返回升级页与 APK。点「一键停止」关闭全部服务与热点。</string>
+
+    <string name="eula_title">版权声明</string>
+    <string name="eula_agree">同意</string>
+    <string name="eula_reject">拒绝</string>
+    <string name="eula_content">本文和工具不是为了让“车友”在使用车机时，自己进行破解使用。然而，我认为每个人都应该有测试和备份自己车机程序的选择。本文原理和工具完全免费，仅供研究车机原理测试使用，任何个人和组织不得以任何形式进行出售，任何商业行为与我本人没有任何关系，并非我的本意。如果你车机有任何问题，请前往长城4S店处理。\n\n本人不鼓励自行破解，对于不正确的使用，请自行承担责任。我不会同意以任何形式进行车机破解和不负责任的非法使用。当且仅当你拥有了软件的完整副本时，那么你可以将这些程序用于备份目的，且仅用于备份目的。最终用户许可协议(EULA)的影响如何，还有待观察，它不能取代法律，请务必牢记。此外，不对使用工具可能发生的损失或任何数据错误承担任何责任。\n\n如果你使用本工具，则表示你自动同意上述书面协议，因此，有关 EULA 影响的任何责任和后果请自负。根据《计算机软件保护条例》的第十七条规定：为了学习和研究软件内含的设计思想和原理，通过安装、显示、传输或者存储软件等方式使用软件的，可以不经软件著作权人许可，不向其支付报酬。本文和工具作为原理研究、交流使用，完全免费，任何人不得用于商业用途，且下载后请务必于 24 小时内删除，如果是付费获得，那么你肯定被骗了！！！\n\n计算机软件保护条例\nhttps://www.gov.cn/gongbao/content/2013/content_2339471.htm</string>
+</resources>
